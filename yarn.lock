@@ -228,6 +228,11 @@
   dependencies:
     "@babel/types" "^7.8.3"
 
+"@babel/helper-plugin-utils@^7.29.17":
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/helper-plugin-utils/-/helper-plugin-utils-7.29.17.tgz#234b16c36cbb85638e029ffd631e169b076d9e74"
+  integrity sha512-pdztM6tDPJu52CYy07frAD1XpDAvndtxPhPyehcarNv5Pyq5hutWmTVXd0XIPaI749vUIJ+vxG6KYWoVExn+lg==
+
 "@babel/helper-plugin-utils@^7.8.0", "@babel/helper-plugin-utils@^7.8.3":
   version "7.8.3"
   resolved "https://registry.yarnpkg.com/@babel/helper-plugin-utils/-/helper-plugin-utils-7.8.3.tgz#9ea293be19babc0f52ff8ca88b34c3611b208670"
@@ -282,6 +287,11 @@
   integrity sha512-3x3yOeyBhW851hroze7ElzdkeRXQYQbFIb7gLK1WQYsw2GWDay5gAJNw1sWJ0VFP6z5J1whqeXH/WCdCjZv6dA==
   dependencies:
     "@babel/types" "^7.8.3"
+
+"@babel/helper-validator-option@^7.29.17":
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/helper-validator-option/-/helper-validator-option-7.29.17.tgz#40bef710e23dfa0d90d93cdf87ea0a0be86c2529"
+  integrity sha512-Pr+bjfbd4TYVax16KyHVyElTnid5nbWQWQvA/dPlESoKVZ8B4eTAUhoqug/mtD9hWAEgIQIOyvjUBMI9HjdrGw==
 
 "@babel/helper-wrap-function@^7.8.3":
   version "7.8.3"
@@ -422,12 +432,12 @@
   dependencies:
     "@babel/helper-plugin-utils" "^7.8.0"
 
-"@babel/plugin-syntax-flow@^7.8.3":
-  version "7.8.3"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-syntax-flow/-/plugin-syntax-flow-7.8.3.tgz#f2c883bd61a6316f2c89380ae5122f923ba4527f"
-  integrity sha512-innAx3bUbA0KSYj2E2MNFSn9hiCeowOFLxlsuhXzw8hMQnzkDomUr9QCD7E9VF60NmnG1sNTuuv6Qf4f8INYsg==
+"@babel/plugin-syntax-flow@^7.29.17":
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-syntax-flow/-/plugin-syntax-flow-7.29.17.tgz#6b99565a2a25f7a6186d21eb53251ca860fff808"
+  integrity sha512-x3+ngZuQRMinIOvrp6m5Z9DPWnlrC/KH52Xfhrb6BMxhNfDuVmkZS4JBg6HzGnRv1zU3aTkuSNDI3NSeU0MVYQ==
   dependencies:
-    "@babel/helper-plugin-utils" "^7.8.3"
+    "@babel/helper-plugin-utils" "^7.29.17"
 
 "@babel/plugin-syntax-json-strings@^7.8.0":
   version "7.8.3"
@@ -560,13 +570,13 @@
     "@babel/helper-builder-binary-assignment-operator-visitor" "^7.8.3"
     "@babel/helper-plugin-utils" "^7.8.3"
 
-"@babel/plugin-transform-flow-strip-types@^7.8.3":
-  version "7.8.3"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-flow-strip-types/-/plugin-transform-flow-strip-types-7.8.3.tgz#da705a655466b2a9b36046b57bf0cbcd53551bd4"
-  integrity sha512-g/6WTWG/xbdd2exBBzMfygjX/zw4eyNC4X8pRaq7aRHRoDUCzAIu3kGYIXviOv8BjCuWm8vDBwjHcjiRNgXrPA==
+"@babel/plugin-transform-flow-strip-types@^7.29.17":
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-flow-strip-types/-/plugin-transform-flow-strip-types-7.29.17.tgz#90400d905f279d20684e4bee45ab67c845bdb6f5"
+  integrity sha512-PHliSOh5yR2JN3PT1tRH8L6zd1NauqhXOK863WCFEmjzUphoIMG6hR/MCuoiTeDFNj8Zzu7VEwROVXOxuagLpA==
   dependencies:
-    "@babel/helper-plugin-utils" "^7.8.3"
-    "@babel/plugin-syntax-flow" "^7.8.3"
+    "@babel/helper-plugin-utils" "^7.29.17"
+    "@babel/plugin-syntax-flow" "^7.29.17"
 
 "@babel/plugin-transform-for-of@^7.8.4":
   version "7.8.4"
@@ -844,13 +854,14 @@
     levenary "^1.1.1"
     semver "^5.5.0"
 
-"@babel/preset-flow@^7.7.4":
-  version "7.8.3"
-  resolved "https://registry.yarnpkg.com/@babel/preset-flow/-/preset-flow-7.8.3.tgz#52af74c6a4e80d889bd9436e8e278d0fecac6e18"
-  integrity sha512-iCXFk+T4demnq+dNLLvlGOgvYF6sPZ/hS1EmswugOqh1Ysp2vuiqJzpgsnp5rW8+6dLJT/0CXDzye28ZH6BAfQ==
+"@babel/preset-flow@^7.18.6":
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/preset-flow/-/preset-flow-7.29.17.tgz#1ed383acd77488816a5e879f0d746670326a043c"
+  integrity sha512-62Ql+cZLLmC5c6bwZ634HPKyMRZ5FuUFI3jBLYE1FkX1S9wPB5GYoh4s1hkhOKJqyAmtTrEl5XGzaLtEoRB2/A==
   dependencies:
-    "@babel/helper-plugin-utils" "^7.8.3"
-    "@babel/plugin-transform-flow-strip-types" "^7.8.3"
+    "@babel/helper-plugin-utils" "^7.29.17"
+    "@babel/helper-validator-option" "^7.29.17"
+    "@babel/plugin-transform-flow-strip-types" "^7.29.17"
 
 "@babel/preset-react@^7.7.4":
   version "7.8.3"
@@ -869,6 +880,11 @@
   integrity sha512-kq6anf9JGjW8Nt5rYfEuGRaEAaH1mkv3Bbu6rYvLOpPh/RusSJXuKPEAoZ7L7gybZkchE8+NV5g9vKF4AGAtsA==
   dependencies:
     regenerator-runtime "^0.13.2"
+
+"@babel/runtime@^7.20.13":
+  version "7.29.20"
+  resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.29.20.tgz#76c66c3663ede8bdd57081980007a5938f78331c"
+  integrity sha512-Q7uQeXR2XfuvErVZpkPQR71QDIuQ7jNCDgERD8JWLWyREcNj3MGHnt8DMstJPlCnwx5SwNcDsg7ZB/5GqcW+LQ==
 
 "@babel/runtime@^7.7.2", "@babel/runtime@^7.7.6":
   version "7.8.4"
@@ -5046,13 +5062,13 @@ gatsby-page-utils@^0.0.39:
     lodash "^4.17.15"
     micromatch "^3.1.10"
 
-gatsby-plugin-flow@^1.1.20:
-  version "1.1.20"
-  resolved "https://registry.yarnpkg.com/gatsby-plugin-flow/-/gatsby-plugin-flow-1.1.20.tgz#84e2c802e569ec4a089257c94a219f4fe7a66cdf"
-  integrity sha512-zaZYSuCwjBDNj4MBq+5Wn98Qca1Xx+eYz8Tni9Vm7zB9WUdmNI72jqsMSMueHhISdFLTTFHMYMnVB7WA31nh4w==
+gatsby-plugin-flow@^4.16.1:
+  version "4.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-flow/-/gatsby-plugin-flow-4.16.1.tgz#1f348fcc46f8d5df9fe094fab87cf5866751ea87"
+  integrity sha512-kSI7HRRg0g+m0nlxuMbbtveHv+v0IkpTiA6fXHMae+YT6AZRT54U0vQkEIt1XiSGiRePfdqDF8r1Qp8ZO8k7KA==
   dependencies:
-    "@babel/preset-flow" "^7.7.4"
-    "@babel/runtime" "^7.7.6"
+    "@babel/preset-flow" "^7.18.6"
+    "@babel/runtime" "^7.20.13"
 
 gatsby-plugin-page-creator@^2.1.40:
   version "2.1.40"
